@@ -46,7 +46,7 @@ font-weight:600;font-size:12.5px}
 .grid2{display:grid;grid-template-columns:250px 1fr;gap:16px}
 .donutwrap{display:flex;flex-direction:column;align-items:center;gap:12px;padding:2px 0 4px}
 .donut{width:132px;height:132px;border-radius:50%;position:relative;flex:none;
-background:conic-gradient(from -90deg,#e2e8f0 0 80.09%,#e08a1e 80.09% 96.02%,#dc2626 96.02% 100%)}
+background:conic-gradient(from -90deg,#e2e8f0 0 85.48%,#e08a1e 85.48% 96.25%,#dc2626 96.25% 100%)}
 .donut::after{content:"";position:absolute;inset:26px;background:#fff;border-radius:50%}
 .donut b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;
 justify-content:center;font-size:22px;font-weight:700;z-index:1}
@@ -107,8 +107,9 @@ position:relative;overflow:hidden;height:110px;display:flex;align-items:flex-end
 <div class="meta">
 数据源：知音楼《电商售后综合日度人效数据》· 服务单明细 ｜ 组别依据「当前技能组」<br>
 <b>wk47</b> 11.13–11.19（310 单）· <b>wk48</b> 11.20–11.26（238 单）· <b>wk49</b> 11.27–12.03（277 单）· <b>wk50</b> 12.04–12.10（427 单）· 四周均各 7 个自然日，口径可比<br>
-四周合计 1252 单，有问题 195 单，整体 15.6%<br>
-判定口径：既写清争议产生原因、又写明用户不认可的具体点＝无问题；缺任一项＝有问题。四周采用同一口径逐条判定<br>
+四周合计 1252 单，有问题 169 单，整体 13.5%<br>
+判定口径：写清争议事项或用户不认可的原因/具体点＝无问题；只写扣费事实＋「不认可」、或纯诉求无背景＝有问题。四周采用同一口径逐条判定<br>
+补充口径（12.12）：书包赠品、发票类型、退货退款链接、赠书规则等已写明具体争议事项/诉求的，即使以「不认可」收尾也算无问题；同模板四周已统一回改<br>
 已剔除 7 位未归属组人员（刘文、李诗雨、张富康、黄琴、李宗泽、郭项天、张帅磊）
 </div>
 
@@ -116,16 +117,16 @@ position:relative;overflow:hidden;height:110px;display:flex;align-items:flex-end
   <div class="kpi"><span>本周工单（wk50）</span><b>427<em>单</em></b>
     <div class="mini"><i style="width:100%;background:#cbd5e1"></i></div>
     <small>较上周 277 单，+150 单</small></div>
-  <div class="kpi"><span>本周有问题工单</span><b style="color:#dc2626">85<em>单</em></b>
-    <div class="mini"><i style="width:19.9%;background:#dc2626"></i></div>
-    <small>占本周 19.9%，上周 14.8%</small></div>
+  <div class="kpi"><span>本周有问题工单</span><b style="color:#dc2626">62<em>单</em></b>
+    <div class="mini"><i style="width:14.5%;background:#dc2626"></i></div>
+    <small>占本周 14.5%，上周 14.1%</small></div>
   <div class="kpi"><span>整体问题率环比</span>
-    <b style="color:#dc2626">↑ 5.1<em>pp</em></b>
-    <div class="mini"><i style="width:19.9%;background:#dc2626"></i></div>
-    <small>14.8% → 19.9%，四周新高</small></div>
-  <div class="kpi"><span>恶化最多</span><b style="color:#dc2626">课程组</b>
-    <div class="mini"><i style="width:60%;background:#dc2626"></i></div>
-    <small>+9.2pp · 升幅最小：小店组 +4.3pp</small></div>
+    <b style="color:#dc2626">↑ 0.4<em>pp</em></b>
+    <div class="mini"><i style="width:14.5%;background:#dc2626"></i></div>
+    <small>14.1% → 14.5%，四周最高但升幅收窄</small></div>
+  <div class="kpi"><span>问题率最高组</span><b style="color:#dc2626">小店组 23.4%</b>
+    <div class="mini"><i style="width:23.4%;background:#dc2626"></i></div>
+    <small>升幅最大：图书组 +8.7pp · 最小：课程组 +0.5pp</small></div>
 </div>
 
 <div class="panel">
@@ -135,15 +136,15 @@ position:relative;overflow:hidden;height:110px;display:flex;align-items:flex-end
     <div class="tcol"><span class="tval" style="color:#9aa3af">14.2%</span>
       <div class="tbar"><i style="height:14.2%;background:#cbd5e1"></i></div>
       <span class="tlbl">wk47 · 11.13–11.19<br>44/310</span></div>
-    <div class="tcol"><span class="tval" style="color:#16a34a">10.5%</span>
-      <div class="tbar"><i style="height:10.5%;background:#86efac"></i></div>
-      <span class="tlbl">wk48 · 11.20–11.26<br>25/238　↓3.7pp</span></div>
-    <div class="tcol"><span class="tval" style="color:#d97706">14.8%</span>
-      <div class="tbar"><i style="height:14.8%;background:#fcd34d"></i></div>
-      <span class="tlbl">wk49 · 11.27–12.03<br>41/277　↑4.3pp</span></div>
-    <div class="tcol"><span class="tval" style="color:#dc2626">19.9%</span>
-      <div class="tbar"><i style="height:19.9%;background:#fca5a5"></i></div>
-      <span class="tlbl">wk50 · 12.04–12.10<br>85/427　↑5.1pp</span></div>
+    <div class="tcol"><span class="tval" style="color:#16a34a">10.1%</span>
+      <div class="tbar"><i style="height:10.1%;background:#86efac"></i></div>
+      <span class="tlbl">wk48 · 11.20–11.26<br>24/238　↓4.1pp</span></div>
+    <div class="tcol"><span class="tval" style="color:#d97706">14.1%</span>
+      <div class="tbar"><i style="height:14.1%;background:#fcd34d"></i></div>
+      <span class="tlbl">wk49 · 11.27–12.03<br>39/277　↑4.0pp</span></div>
+    <div class="tcol"><span class="tval" style="color:#dc2626">14.5%</span>
+      <div class="tbar"><i style="height:14.5%;background:#fca5a5"></i></div>
+      <span class="tlbl">wk50 · 12.04–12.10<br>62/427　↑0.4pp</span></div>
   </div>
 </div>
 
@@ -164,20 +165,20 @@ position:relative;overflow:hidden;height:110px;display:flex;align-items:flex-end
     <tr>
       <td class="gn"><i style="background:#dc2626"></i>小店组</td>
       <td class="num nowrap">129 / 23 / <b>17.8%</b></td>
-      <td class="num nowrap">109 / 15 / <b>13.8%</b></td>
-      <td class="num nowrap">132 / 26 / <b>19.7%</b></td>
-      <td class="num nowrap">167 / <b style="color:#dc2626">40</b></td>
-      <td class="cell"><span class="bwrap"><span class="bar"><i style="width:24.0%;background:#dc2626"></i></span><span class="ref" style="left:19.7%" title="上周 19.7%"></span></span><span class="pct" style="color:#dc2626">24.0%</span></td>
-      <td class="cell" style="color:#dc2626;font-weight:650;font-variant-numeric:tabular-nums">↑&nbsp;4.3pp</td>
+      <td class="num nowrap">109 / 14 / <b>12.8%</b></td>
+      <td class="num nowrap">132 / 25 / <b>18.9%</b></td>
+      <td class="num nowrap">167 / <b style="color:#dc2626">39</b></td>
+      <td class="cell"><span class="bwrap"><span class="bar"><i style="width:23.4%;background:#dc2626"></i></span><span class="ref" style="left:18.9%" title="上周 18.9%"></span></span><span class="pct" style="color:#dc2626">23.4%</span></td>
+      <td class="cell" style="color:#dc2626;font-weight:650;font-variant-numeric:tabular-nums">↑&nbsp;4.5pp</td>
     </tr>
     <tr>
       <td class="gn"><i style="background:#e08a1e"></i>课程组</td>
       <td class="num nowrap">148 / 16 / <b>10.8%</b></td>
       <td class="num nowrap">114 / 6 / <b>5.3%</b></td>
-      <td class="num nowrap">91 / 7 / <b>7.7%</b></td>
-      <td class="num nowrap">225 / <b style="color:#e08a1e">38</b></td>
-      <td class="cell"><span class="bwrap"><span class="bar"><i style="width:16.9%;background:#e08a1e"></i></span><span class="ref" style="left:7.7%" title="上周 7.7%"></span></span><span class="pct" style="color:#e08a1e">16.9%</span></td>
-      <td class="cell" style="color:#dc2626;font-weight:650;font-variant-numeric:tabular-nums">↑&nbsp;9.2pp</td>
+      <td class="num nowrap">91 / 6 / <b>6.6%</b></td>
+      <td class="num nowrap">225 / <b style="color:#e08a1e">16</b></td>
+      <td class="cell"><span class="bwrap"><span class="bar"><i style="width:7.1%;background:#e08a1e"></i></span><span class="ref" style="left:6.6%" title="上周 6.6%"></span></span><span class="pct" style="color:#e08a1e">7.1%</span></td>
+      <td class="cell" style="color:#dc2626;font-weight:650;font-variant-numeric:tabular-nums">↑&nbsp;0.5pp</td>
     </tr>
     <tr>
       <td class="gn"><i style="background:#16a34a"></i>图书组</td>
@@ -205,11 +206,11 @@ position:relative;overflow:hidden;height:110px;display:flex;align-items:flex-end
   <div class="panel">
     <div class="ph"><h3>本周构成</h3></div>
     <div class="donutwrap">
-      <div class="donut"><b>85<em>有问题</em></b></div>
+      <div class="donut"><b>62<em>有问题</em></b></div>
       <div class="lg">
-        <div><i style="background:#e2e8f0"></i>描述无问题<b>342</b></div>
-        <div><i style="background:#e08a1e"></i>未明确争议原因<b>68</b></div>
-        <div><i style="background:#dc2626"></i>未明确争议点<b>17</b></div>
+        <div><i style="background:#e2e8f0"></i>描述无问题<b>365</b></div>
+        <div><i style="background:#e08a1e"></i>未明确争议原因<b>46</b></div>
+        <div><i style="background:#dc2626"></i>未明确争议点<b>16</b></div>
       </div>
     </div>
   </div>
@@ -219,20 +220,20 @@ position:relative;overflow:hidden;height:110px;display:flex;align-items:flex-end
     <div class="srow">
       <span class="slabel"><i style="background:#dc2626"></i>小店组</span>
       <span class="sbar">
-        <i style="width:76.05%;background:#e2e8f0"></i>
+        <i style="width:76.65%;background:#e2e8f0"></i>
         <i style="width:19.76%;background:#e08a1e"></i>
-        <i style="width:4.19%;background:#dc2626"></i>
+        <i style="width:3.59%;background:#dc2626"></i>
       </span>
-      <span class="snum">40<em>/167</em></span>
+      <span class="snum">39<em>/167</em></span>
     </div>
     <div class="srow">
       <span class="slabel"><i style="background:#e08a1e"></i>课程组</span>
       <span class="sbar">
-        <i style="width:83.11%;background:#e2e8f0"></i>
-        <i style="width:14.22%;background:#e08a1e"></i>
+        <i style="width:92.89%;background:#e2e8f0"></i>
+        <i style="width:4.44%;background:#e08a1e"></i>
         <i style="width:2.67%;background:#dc2626"></i>
       </span>
-      <span class="snum">38<em>/225</em></span>
+      <span class="snum">16<em>/225</em></span>
     </div>
     <div class="srow">
       <span class="slabel"><i style="background:#16a34a"></i>图书组</span>
@@ -262,25 +263,25 @@ position:relative;overflow:hidden;height:110px;display:flex;align-items:flex-end
 
 <div class="verdict">
   <h3>结论</h3>
-  <div class="vitem"><b>1</b><span><b style="color:#dc2626">整体问题率连续第二周回升，+5.1pp</b>（14.8% → 19.9%），四周新高；问题单 41 → 85（+44），工单量 277 → 427（+150）。量增的同时质量也在下滑，问题单增幅（+107%）明显快于工单增幅（+54%）。</span></div>
-  <div class="vitem"><b>2</b><span><b style="color:#dc2626">课程组是最大恶化来源</b>：7.7% → 16.9%（+9.2pp），38 条问题占本周全部问题的 44.7%；刘艳芬 10 条、卢正飞 9 条、柏忆涵 5 条，三人合计 24 条。小店组 24.0% 仍是各组最高，蔡思凡 10 条、张芳瑜 8 条、赵语婷 5 条。</span></div>
+  <div class="vitem"><b>1</b><span><b style="color:#dc2626">整体问题率微升 +0.4pp</b>（14.1% → 14.5%），为四周最高但升幅已明显收窄；问题单 39 → 62（+23），工单量 277 → 427（+150）。问题单增幅 +59% 与工单增幅 +54% 接近，<b>量增是主因，描述质量基本持平</b>。</span></div>
+  <div class="vitem"><b>2</b><span><b style="color:#dc2626">小店组 23.4% 仍是各组最高</b>（18.9% → 23.4%，+4.5pp），39 条问题占本周全部问题的 62.9%；蔡思凡 10 条、张芳瑜 8 条、赵语婷 5 条。课程组 7.1% 升幅最小（+0.5pp），16 条占 25.8%；升幅最大的 图书组 +8.7pp 样本偏小，见下条。</span></div>
   <div class="vitem"><b>3</b><span><b style="color:#dc2626">图书组 18.2%（+8.7pp）但样本仅 22 单、4 条问题</b>，样本过小不建议参与排名；四周在 9.5%–26.7% 间大幅摆动，正是小样本的典型表现。</span></div>
-  <div class="vitem"><b>4</b><span><b>短板还是「原因没交代」</b>：本周 85 条问题里 68 条（80.0%）属「未明确争议原因」，多为「教材/教具涂写，不认可扣费」「不认可没有书包赠品」这类只写扣费事实不写用户依据的模板句；「未明确争议点」17 条（仅关联单号 / 仅催办 / 纯核实）。改进方向不变：<b>补一句用户的原话或依据</b>。</span></div>
-  <div class="vitem"><b>5</b><span><b>口径核验与人员表</b>：本周判定严格度与前三周一致（问题组平均 35 字 / 无问题组 67 字，wk48 标定为 39 / 71 字）；空壳描述占比由 wk49 的 17.0% 升至 21.3%，上升为真实变化而非口径放宽。本周人员表恢复至 55 人，未匹配降至 13 单（3.0%），远低于 wk49 的 11.9%，组间对比可比性已恢复。</span></div>
+  <div class="vitem"><b>4</b><span><b>短板还是「原因没交代」</b>：本周 62 条问题里 46 条（74.2%）属「未明确争议原因」，多为「教材/教具涂写，不认可扣费」「不认可教具费，赠品费用」这类只写扣费事实、不写用户依据的模板句；「未明确争议点」16 条（仅关联单号 / 仅催办 / 纯核实）。注意：书包赠品、发票类型、退货退款链接、赠书规则等<b>已写明具体争议事项</b>的，按 12.12 补充口径归「描述无问题」。改进方向不变：<b>补一句用户的原话或依据</b>。</span></div>
+  <div class="vitem"><b>5</b><span><b>口径核验与人员表</b>：本周判定严格度与前三周一致（问题组平均 34 字 / 无问题组 65 字，wk48 标定为 39 / 71 字）；含「不认可」行判有问题比例 14.1%，落在历史 12%–18% 区间内。本轮按用户口径新增「具体争议事项」专项规则并四周同模板统一回改共 26 条，未出现口径漂移。本周人员表恢复至 55 人，未匹配降至 13 单（3.0%），远低于 wk49 的 11.9%，组间对比可比性已恢复。</span></div>
 </div>
 
 <div class="panel" style="padding-bottom:6px">
   <div class="ph"><h3>wk50 问题明细（12.04–12.10）</h3>
-    <span class="note">共 85 条，按组展开</span></div>
+    <span class="note">共 62 条，按组展开</span></div>
 </div>
   <div class="panel">
     <div class="ph"><span class="dot" style="background:#dc2626"></span>
       <h3>小店组</h3>
-      <span class="cnt" style="color:#dc2626">40</span>
-      <span class="sub">有问题 / 共 167 单 · 组内 24.0%</span>
+      <span class="cnt" style="color:#dc2626">39</span>
+      <span class="sub">有问题 / 共 167 单 · 组内 23.4%</span>
       <span class="note">wk50 · 12.04–12.10</span></div>
-    <div class="chips"><span class="chip">蔡思凡<b>10</b></span><span class="chip">张芳瑜<b>8</b></span><span class="chip">赵语婷<b>5</b></span><span class="chip">王喆<b>4</b></span><span class="chip">薛蕾<b>3</b></span><span class="chip">陈文杰<b>3</b></span><span class="chip">于才淇<b>2</b></span><span class="chip">于泽源<b>2</b></span><span class="chip">关晶<b>1</b></span><span class="chip">唐雅<b>1</b></span><span class="chip">李奕<b>1</b></span></div>
-    <details><summary>展开 40 条问题描述明细</summary>
+    <div class="chips"><span class="chip">蔡思凡<b>10</b></span><span class="chip">张芳瑜<b>8</b></span><span class="chip">赵语婷<b>5</b></span><span class="chip">王喆<b>3</b></span><span class="chip">薛蕾<b>3</b></span><span class="chip">陈文杰<b>3</b></span><span class="chip">于才淇<b>2</b></span><span class="chip">于泽源<b>2</b></span><span class="chip">关晶<b>1</b></span><span class="chip">唐雅<b>1</b></span><span class="chip">李奕<b>1</b></span></div>
+    <details><summary>展开 39 条问题描述明细</summary>
       <ul class="list">
           <li><span class="tag">原因</span><span class="who">于才淇</span><span class="sid">261206001506</span><span class="ds">用户不认可教材费 辛苦老师解释一下</span></li>
           <li><span class="tag">原因</span><span class="who">于泽源</span><span class="sid">261209000078</span><span class="ds">用户退费，告知开课且出勤2节需扣除对应费用，用户不认可上课形式，要求全额退，辛苦老师处理</span></li>
@@ -319,7 +320,6 @@ position:relative;overflow:hidden;height:110px;display:flex;align-items:flex-end
           <li><span class="tag t2">点</span><span class="who">关晶</span><span class="sid">261206000905</span><span class="ds">用户进线表示需要更换班主任，询问原因，用户要求售后老师致电处理，辛苦老师对接谢谢</span></li>
           <li><span class="tag t2">点</span><span class="who">张芳瑜</span><span class="sid">261205006326</span><span class="ds">用户下单动图法 扫码无法获取资源 辛苦联系</span></li>
           <li><span class="tag t2">点</span><span class="who">李奕</span><span class="sid">261205001791</span><span class="ds">用户下单小学数学299的学习内容，后台查询由于上课时间冲突无法植入，告知用户可以提供其余号码，用户表示没有</span></li>
-          <li><span class="tag t2">点</span><span class="who">王喆</span><span class="sid">261209002065</span><span class="ds">用户进线要求更换主体重新开具发票，客服反馈后开票人员未重新开出，用户再次进线催促，需要 值班主管今晚21点前回电尾号0708，个人普票（抬头赵世豪）到底哪天几点前发到邮箱</span></li>
           <li><span class="tag t2">点</span><span class="who">王喆</span><span class="sid">261205004772</span><span class="ds">用户表示没有收到之前承诺的回电，要求下午重新触达，辛苦老师处理</span></li>
           <li><span class="tag t2">点</span><span class="who">赵语婷</span><span class="sid">261210003817</span><span class="ds">用户反馈自己中奖了播播间的手表。这边在手表的表格没有查看到用户。辛苦老师核实查看一下谢谢13966882151</span></li>
       </ul>
@@ -328,44 +328,22 @@ position:relative;overflow:hidden;height:110px;display:flex;align-items:flex-end
   <div class="panel">
     <div class="ph"><span class="dot" style="background:#e08a1e"></span>
       <h3>课程组</h3>
-      <span class="cnt" style="color:#e08a1e">38</span>
-      <span class="sub">有问题 / 共 225 单 · 组内 16.9%</span>
+      <span class="cnt" style="color:#e08a1e">16</span>
+      <span class="sub">有问题 / 共 225 单 · 组内 7.1%</span>
       <span class="note">wk50 · 12.04–12.10</span></div>
-    <div class="chips"><span class="chip">刘艳芬<b>10</b></span><span class="chip">卢正飞<b>9</b></span><span class="chip">柏忆涵<b>5</b></span><span class="chip">李雨婷<b>4</b></span><span class="chip">吴帅琪<b>3</b></span><span class="chip">朱玺<b>2</b></span><span class="chip">王嘉琦<b>2</b></span><span class="chip">王衎<b>1</b></span><span class="chip">朱丹<b>1</b></span><span class="chip">徐康程<b>1</b></span></div>
-    <details><summary>展开 38 条问题描述明细</summary>
+    <div class="chips"><span class="chip">卢正飞<b>4</b></span><span class="chip">李雨婷<b>3</b></span><span class="chip">刘艳芬<b>2</b></span><span class="chip">柏忆涵<b>2</b></span><span class="chip">朱玺<b>1</b></span><span class="chip">吴帅琪<b>1</b></span><span class="chip">朱丹<b>1</b></span><span class="chip">王嘉琦<b>1</b></span><span class="chip">徐康程<b>1</b></span></div>
+    <details><summary>展开 16 条问题描述明细</summary>
       <ul class="list">
           <li><span class="tag">原因</span><span class="who">刘艳芬</span><span class="sid">261209003321</span><span class="ds">用户需要更改登录号码，提供的号码中有棵程无法更改，且也无法更改，用户不认可，辛苦老师处理。</span></li>
-          <li><span class="tag">原因</span><span class="who">刘艳芬</span><span class="sid">261209000890</span><span class="ds">用户9.5号下单10.11上棵，没有赠品书包，用户不认可，辛苦老师处理。</span></li>
-          <li><span class="tag">原因</span><span class="who">刘艳芬</span><span class="sid">261207002079</span><span class="ds">用户11.26下单 11.28开棵.无赠品书包不认可，需要书包 辛苦老师</span></li>
-          <li><span class="tag">原因</span><span class="who">刘艳芬</span><span class="sid">261207000449</span><span class="ds">7月18日开课的伴读书房没有书包，用户不认可，需要书包，辛苦老师处理。</span></li>
-          <li><span class="tag">原因</span><span class="who">刘艳芬</span><span class="sid">261206000248</span><span class="ds">用户11.14下单.11.27开课，不认可没有赠品书包，辛苦老师处理。</span></li>
-          <li><span class="tag">原因</span><span class="who">刘艳芬</span><span class="sid">261205003090</span><span class="ds">用户购买伴读书房需要开企业发票，不接受个人发票，辛苦老师处理。</span></li>
-          <li><span class="tag">原因</span><span class="who">刘艳芬</span><span class="sid">261205002427</span><span class="ds">用户10.31下单，不认可没有赠品书包，辛苦老师处理。</span></li>
-          <li><span class="tag">原因</span><span class="who">刘艳芬</span><span class="sid">261205001341</span><span class="ds">用户11.17下单，不认可没有书包赠品。辛苦老师处理。</span></li>
-          <li><span class="tag">原因</span><span class="who">刘艳芬</span><span class="sid">261205000654</span><span class="ds">用户11.13日下单，需要赠品书包。正常告知没有，不认可，辛苦老师处理。</span></li>
-          <li><span class="tag">原因</span><span class="who">卢正飞</span><span class="sid">261206009148</span><span class="ds">用户已申请过一次退货退款，第二个包裹要求重新提供新的退货退款链接，正常告知无法提供不认可</span></li>
-          <li><span class="tag">原因</span><span class="who">卢正飞</span><span class="sid">261206005121</span><span class="ds">冬1期要求补赠书包，不认可退款重拍</span></li>
-          <li><span class="tag">原因</span><span class="who">卢正飞</span><span class="sid">261205006152</span><span class="ds">冬1期用户要求补赠书包，正常告知不支持不认可</span></li>
-          <li><span class="tag">原因</span><span class="who">卢正飞</span><span class="sid">261205006151</span><span class="ds">冬1期用户要求补赠书包，正常告知不支持不认可</span></li>
           <li><span class="tag">原因</span><span class="who">卢正飞</span><span class="sid">261205004541</span><span class="ds">订单商品不在销售期，不认可退款重拍，要求我们自己想办法</span></li>
-          <li><span class="tag">原因</span><span class="who">卢正飞</span><span class="sid">261204002257</span><span class="ds">用户要求补赠书包，正常解释不支持不认可</span></li>
-          <li><span class="tag">原因</span><span class="who">吴帅琪</span><span class="sid">261205003710</span><span class="ds">用户不认可1-5年级才赠送快乐读书吧下册，已解释告知L0是没有这个赠书的，但用户还是不认可，辛苦老师处理</span></li>
-          <li><span class="tag">原因</span><span class="who">吴帅琪</span><span class="sid">261205003709</span><span class="ds">用户不认可1-5年级才赠送快乐读书吧下册，已解释告知L0是没有这个赠书的，但用户还是不认可，辛苦老师处理</span></li>
           <li><span class="tag">原因</span><span class="who">朱丹</span><span class="sid">261207000662</span><span class="ds">用户需要办理退费，涂写了部分书籍，不认可整套扣除书费，诉求少扣点，辛苦老师处理</span></li>
           <li><span class="tag">原因</span><span class="who">朱玺</span><span class="sid">261210000263</span><span class="ds">用户签收一套书本，已使用其中一本，不认可扣费一套，辛苦老师处理</span></li>
-          <li><span class="tag">原因</span><span class="who">朱玺</span><span class="sid">261207001376</span><span class="ds">用户订单非冬2和冬3，无法登记书包，用户诉求要求赠送书包，辛苦老师处理</span></li>
-          <li><span class="tag">原因</span><span class="who">李雨婷</span><span class="sid">261207005242</span><span class="ds">用户冬一期要求补发书包，多次告知不支持，用户不认可，辛苦老师去电处理</span></li>
           <li><span class="tag">原因</span><span class="who">李雨婷</span><span class="sid">261207002227</span><span class="ds">用户进线要求退费，客服告知书籍需要按照一套96.77 扣除，用户不认可，辛苦老师去电，出勤一节</span></li>
           <li><span class="tag">原因</span><span class="who">李雨婷</span><span class="sid">261207002130</span><span class="ds">用户进线要求退费，客服告知书籍需要按照一套96.77 扣除，用户不认可，辛苦老师去电，出勤一节</span></li>
           <li><span class="tag">原因</span><span class="who">李雨婷</span><span class="sid">261205005276</span><span class="ds">用户书籍使用一本，告知需扣96.87一套书，用户不认可，辛苦老师去电处理</span></li>
           <li><span class="tag">原因</span><span class="who">柏忆涵</span><span class="sid">261210000122</span><span class="ds">老师您好，用户出勤2讲 要退伴读书房 解释规则不认可2次棵时费 辛苦去电处理，谢谢</span></li>
           <li><span class="tag">原因</span><span class="who">柏忆涵</span><span class="sid">261205002539</span><span class="ds">老师您好，用户要退伴读 出勤5 书本费55元 解释规则不认可 要求全额退 辛苦去电处理，谢谢</span></li>
-          <li><span class="tag">原因</span><span class="who">柏忆涵</span><span class="sid">261205001086</span><span class="ds">老师您好，用户11月份棵程不认可没有书包 解释安抚不听 辛苦去电处理，谢谢</span></li>
-          <li><span class="tag">原因</span><span class="who">柏忆涵</span><span class="sid">261205001087</span><span class="ds">老师您好，用户11月份棵程不认可没有书包 解释安抚不听 辛苦去电处理，谢谢</span></li>
-          <li><span class="tag">原因</span><span class="who">柏忆涵</span><span class="sid">261205000889</span><span class="ds">老师您好，用户11月份棵程不认可没有书包 解释安抚不听 辛苦去电处理，谢谢</span></li>
-          <li><span class="tag">原因</span><span class="who">王嘉琦</span><span class="sid">261206004820</span><span class="ds">用户咨询书包赠品。不认可当时购买的时候没有，已正常解释辛苦老师处理</span></li>
           <li><span class="tag">原因</span><span class="who">王嘉琦</span><span class="sid">261206001430</span><span class="ds">用户申请退款，已开课2讲，已正常解释扣费规则用户不认可课时费，辛苦老师处理</span></li>
-          <li><span class="tag">原因</span><span class="who">王衎</span><span class="sid">261208004517</span><span class="ds">家长签收词典笔需要换成书包 不愿意自行对接快递员 辛苦老师协助家长下单顺丰</span></li>
           <li><span class="tag t2">点</span><span class="who">刘艳芬</span><span class="sid">261210004002</span><span class="ds">用户反馈说在植波间抽中记星电话手表.表格中并未登记，辛苦老师核实。</span></li>
           <li><span class="tag t2">点</span><span class="who">卢正飞</span><span class="sid">261210000726</span><span class="ds">用户订单需要取消退款，订单目前已退款完成</span></li>
           <li><span class="tag t2">点</span><span class="who">卢正飞</span><span class="sid">261208003893</span><span class="ds">261205004042用户要求安排上门取件</span></li>
@@ -409,19 +387,18 @@ position:relative;overflow:hidden;height:110px;display:flex;align-items:flex-end
 
 <div class="panel" style="padding-bottom:6px">
   <div class="ph"><h3>wk49 问题明细（11.27–12.03 · 对照）</h3>
-    <span class="note">共 41 条，按组展开</span></div>
+    <span class="note">共 39 条，按组展开</span></div>
 </div>
   <div class="panel">
     <div class="ph"><span class="dot" style="background:#dc2626"></span>
       <h3>小店组</h3>
-      <span class="cnt" style="color:#dc2626">26</span>
-      <span class="sub">有问题 / 共 132 单 · 组内 19.7%</span>
+      <span class="cnt" style="color:#dc2626">25</span>
+      <span class="sub">有问题 / 共 132 单 · 组内 18.9%</span>
       <span class="note">wk49 · 11.27–12.03</span></div>
-    <div class="chips"><span class="chip">蔡思凡<b>9</b></span><span class="chip">于才淇<b>5</b></span><span class="chip">赵语婷<b>3</b></span><span class="chip">王喆<b>3</b></span><span class="chip">于泽源<b>2</b></span><span class="chip">姚庆闯<b>1</b></span><span class="chip">唐雅<b>1</b></span><span class="chip">薛蕾<b>1</b></span><span class="chip">靳浩南<b>1</b></span></div>
-    <details><summary>展开 26 条问题描述明细</summary>
+    <div class="chips"><span class="chip">蔡思凡<b>9</b></span><span class="chip">于才淇<b>4</b></span><span class="chip">赵语婷<b>3</b></span><span class="chip">王喆<b>3</b></span><span class="chip">于泽源<b>2</b></span><span class="chip">姚庆闯<b>1</b></span><span class="chip">唐雅<b>1</b></span><span class="chip">薛蕾<b>1</b></span><span class="chip">靳浩南<b>1</b></span></div>
+    <details><summary>展开 25 条问题描述明细</summary>
       <ul class="list">
           <li><span class="tag">原因</span><span class="who">于才淇</span><span class="sid">261203003285</span><span class="ds">辛苦老师对接家长解释教材扣费问题 用户不认可扣费</span></li>
-          <li><span class="tag">原因</span><span class="who">于才淇</span><span class="sid">261203002300</span><span class="ds">用户不认可课程无法开具对公发票 辛苦老师处理</span></li>
           <li><span class="tag">原因</span><span class="who">于才淇</span><span class="sid">261127001782</span><span class="ds">用户表示教材没有收到 现在要退款辛苦老师召回</span></li>
           <li><span class="tag">原因</span><span class="who">于才淇</span><span class="sid">261127001290</span><span class="ds">用户不认可课时费 辛苦老师对接处理</span></li>
           <li><span class="tag">原因</span><span class="who">于泽源</span><span class="sid">261129006630</span><span class="ds">关联工单261128005261。用户不认可出勤扣费，辛苦老师处理</span></li>
@@ -452,15 +429,14 @@ position:relative;overflow:hidden;height:110px;display:flex;align-items:flex-end
   <div class="panel">
     <div class="ph"><span class="dot" style="background:#e08a1e"></span>
       <h3>课程组</h3>
-      <span class="cnt" style="color:#e08a1e">7</span>
-      <span class="sub">有问题 / 共 91 单 · 组内 7.7%</span>
+      <span class="cnt" style="color:#e08a1e">6</span>
+      <span class="sub">有问题 / 共 91 单 · 组内 6.6%</span>
       <span class="note">wk49 · 11.27–12.03</span></div>
-    <div class="chips"><span class="chip">刘艳芬<b>3</b></span><span class="chip">王嘉琦<b>2</b></span><span class="chip">朱丹<b>1</b></span><span class="chip">卢正飞<b>1</b></span></div>
-    <details><summary>展开 7 条问题描述明细</summary>
+    <div class="chips"><span class="chip">刘艳芬<b>2</b></span><span class="chip">王嘉琦<b>2</b></span><span class="chip">朱丹<b>1</b></span><span class="chip">卢正飞<b>1</b></span></div>
+    <details><summary>展开 6 条问题描述明细</summary>
       <ul class="list">
           <li><span class="tag">原因</span><span class="who">刘艳芬</span><span class="sid">261203003130</span><span class="ds">退款完成后收到书籍，要我们自己找快递上门取。辛苦老师</span></li>
           <li><span class="tag">原因</span><span class="who">刘艳芬</span><span class="sid">261130001666</span><span class="ds">用户要去国外，要赠品和第一次书籍一起发出，辛苦老师对接处理。</span></li>
-          <li><span class="tag">原因</span><span class="who">刘艳芬</span><span class="sid">261129005260</span><span class="ds">用户在店铺下单没有赠品，不认可，需要赠品，辛苦老师对接处理。（不接电话，辛苦留言）</span></li>
           <li><span class="tag">原因</span><span class="who">卢正飞</span><span class="sid">261129007573</span><span class="ds">用户反馈直播间虚假宣传，要求全额退款+三倍赔偿</span></li>
           <li><span class="tag">原因</span><span class="who">朱丹</span><span class="sid">261203000112</span><span class="ds">用户需要办理退款，和一显示听课2节，用户不认可扣除课时费用，辛苦老师处理</span></li>
           <li><span class="tag t2">点</span><span class="who">王嘉琦</span><span class="sid">261129003203</span><span class="ds">用户申请退款L4大阅读，非店铺订单，辛苦老师处理</span></li>
@@ -503,20 +479,19 @@ position:relative;overflow:hidden;height:110px;display:flex;align-items:flex-end
 
 <div class="panel" style="padding-bottom:6px">
   <div class="ph"><h3>wk48 问题明细（11.20–11.26 · 对照）</h3>
-    <span class="note">共 25 条，按组展开</span></div>
+    <span class="note">共 24 条，按组展开</span></div>
 </div>
   <div class="panel">
     <div class="ph"><span class="dot" style="background:#dc2626"></span>
       <h3>小店组</h3>
-      <span class="cnt" style="color:#dc2626">15</span>
-      <span class="sub">有问题 / 共 109 单 · 组内 13.8%</span>
+      <span class="cnt" style="color:#dc2626">14</span>
+      <span class="sub">有问题 / 共 109 单 · 组内 12.8%</span>
       <span class="note">wk48 · 11.20–11.26</span></div>
-    <div class="chips"><span class="chip">关晶<b>3</b></span><span class="chip">李奕<b>3</b></span><span class="chip">赵语婷<b>2</b></span><span class="chip">于才淇<b>1</b></span><span class="chip">夏庆芸<b>1</b></span><span class="chip">陈文杰<b>1</b></span><span class="chip">王喆<b>1</b></span><span class="chip">蔡思凡<b>1</b></span><span class="chip">于泽源<b>1</b></span><span class="chip">薛蕾<b>1</b></span></div>
-    <details><summary>展开 15 条问题描述明细</summary>
+    <div class="chips"><span class="chip">李奕<b>3</b></span><span class="chip">赵语婷<b>2</b></span><span class="chip">关晶<b>2</b></span><span class="chip">于才淇<b>1</b></span><span class="chip">夏庆芸<b>1</b></span><span class="chip">陈文杰<b>1</b></span><span class="chip">王喆<b>1</b></span><span class="chip">蔡思凡<b>1</b></span><span class="chip">于泽源<b>1</b></span><span class="chip">薛蕾<b>1</b></span></div>
+    <details><summary>展开 14 条问题描述明细</summary>
       <ul class="list">
           <li><span class="tag">原因</span><span class="who">于才淇</span><span class="sid">261125000940</span><span class="ds">用户不认可学费表示教材不应该额外扣除 辛苦老师解释</span></li>
           <li><span class="tag">原因</span><span class="who">于泽源</span><span class="sid">261122001294</span><span class="ds">用户退费，告知出勤2节需要扣除课时费，用户不认可，要投诉12306，辛苦老师处理,联系18610384369</span></li>
-          <li><span class="tag">原因</span><span class="who">关晶</span><span class="sid">261126001457</span><span class="ds">用户要求告知赠品具体哪天发出，告知帮其反馈催促加急会尽快发出，用户不认可，辛苦老师处理，谢谢</span></li>
           <li><span class="tag">原因</span><span class="who">关晶</span><span class="sid">261126000323</span><span class="ds">用户要求延期半年，不认可延期三个月，辛苦老师处理，谢谢</span></li>
           <li><span class="tag">原因</span><span class="who">关晶</span><span class="sid">261121004827</span><span class="ds">用户要求延期1年 不认可延期三个月 辛苦老师处理，谢谢</span></li>
           <li><span class="tag">原因</span><span class="who">夏庆芸</span><span class="sid">261123003012</span><span class="ds">用户反馈需要延期半年以上，辛苦老师处理</span></li>
